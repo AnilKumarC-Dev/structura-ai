@@ -55,12 +55,10 @@ export default function ChatPage() {
               }}
             >
               <option>All Knowledge</option>
-              <option>Payments Platform</option>
-              <option>Platform Engineering</option>
-              <option>Security Engineering</option>
-              <option>Merchant Portal</option>
-              <option>Customer Onboarding</option>
-              <option>API Gateway</option>
+              <option>Enabled Services</option>
+              <option>Digital Prime Meta</option>
+              <option>Trace</option>
+              <option>UDC</option>
             </select>
           </div>
         </div>
