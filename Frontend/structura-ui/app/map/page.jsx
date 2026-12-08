@@ -1,9 +1,10 @@
 import Appshell from "../../components/Appshell";
+import KnowledgeMap from "./KnowledgeMap";
 
 export default function MapPage() {
   return (
     <Appshell>
-      <h1>Knowledge Map</h1>
+      <KnowledgeMap />
     </Appshell>
   );
 }

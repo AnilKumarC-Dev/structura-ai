@@ -16,6 +16,8 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+Open [Knowledge Map](http://localhost:3000/map) to try the sample graph. Select a category, then a document to see its own sections and related sections. Select a dotted connection to compare the example source excerpts. This demo uses mock data and does not read uploads or calculate embeddings.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
